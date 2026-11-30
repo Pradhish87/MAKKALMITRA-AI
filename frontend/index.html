@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAKKALMITRA AI</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header>
+<div class="brand"><span class="mark">M</span><div><strong>MAKKALMITRA AI</strong><small>YOUR VOICE. YOUR RIGHTS. YOUR GOVERNMENT.</small></div></div>
+<span class="pill">Independent prototype</span>
+</header>
+<main>
+<section class="hero">
+<p class="eyebrow">BUILD FOR BHARAT / CIVIC ACCESS</p>
+<h1>One voice.<br><em>More opportunities.</em></h1>
+<p id="intro">Discover government benefits through a conversation, not a complicated form.</p>
+<div class="language"><label for="language">Speaking language</label><select id="language"><option value="en">English (India)</option><option value="ta">தமிழ்</option></select></div>
+<p class="privacy">Do not share Aadhaar, bank numbers, phone numbers or exact addresses. Browser voice services may process speech remotely.</p>
+</section>
+<section class="workspace">
+<div class="panel call">
+<div class="panelhead"><div><p class="eyebrow">01 / CONVERSATION</p><h2 id="calltitle">Talk to Mitra</h2></div><button id="reset" class="secondary">Reset</button></div>
+<div id="chat" role="log" aria-live="polite"></div>
+<div class="voicearea"><button id="mic" aria-label="Speak" class="mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg></button><strong id="miclabel">Tap to speak</strong><span id="status" role="status">Ready</span></div>
+<label class="toggle"><input type="checkbox" id="speech" checked> <span>Read assistant replies aloud</span></label>
+<form id="form"><label for="message">Typing fallback / transcript</label><div class="inputrow"><input id="message" maxlength="500" autocomplete="off" placeholder="Type only if voice is unavailable"><button id="send">Send</button></div></form>
+<div class="examples"><button data-example="I am a farmer and need pension information" data-ta="நான் விவசாயி, ஓய்வூதிய தகவல் வேண்டும்">Farmer + pension</button><button data-example="I need cooking gas assistance" data-ta="சமையல் எரிவாயு உதவி வேண்டும்">Cooking gas</button><button data-example="I need a scholarship" data-ta="கல்வி உதவித்தொகை வேண்டும்">Scholarship</button></div>
+</div>
+<div class="panel benefits"><p class="eyebrow">02 / BENEFIT GUIDANCE</p><h2 id="resulttitle">Your next steps</h2><div id="results" aria-live="polite"><div class="empty">Speak about your situation to discover relevant programmes and document guidance.</div></div><button id="summary" class="secondary" disabled>Preview benefit summary</button><pre id="preview" hidden></pre><button id="download" class="secondary" hidden>Save summary locally</button><p class="fine">No SMS or WhatsApp is sent. No application is submitted. Final decisions belong to official authorities.</p></div>
+</section>
+<footer>MAKKALMITRA AI · Round 2 · <a href="https://www.myscheme.gov.in/" target="_blank" rel="noopener">Official scheme discovery</a></footer>
+</main>
+</body>
+</html>
